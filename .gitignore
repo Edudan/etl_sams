@@ -1,5 +1,29 @@
+# Entorno virtual
 venv/
+.env
+*.env
+
+# Archivos de datos
 *.db
+*.sqlite
+*.sqlite3
 *.csv
+*.CSV
+
+# Cachés y compilados de Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Logs
+*.log
+
+# Configs de IDE/Editor
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

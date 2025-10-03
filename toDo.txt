@@ -1,0 +1,15 @@
+El archivo ya viene con casos reales para limpiar:
+	1.	Duplicados (mismos registros repetidos).
+	2.	Precios negativos.
+	3.	Cantidades negativas.
+	4.	Valores nulos en cantidad.
+	5.	Valores nulos en precio.
+	6.	Texto en campo cantidad ("dos").
+	7.	Texto en campo precio ("cincuenta").
+	8.	Columna extra opcional (cupon_descuento).
+	9.	Clientes vacíos ("" o None).
+	10.	Fecha inválida (2025-02-30).
+
+
+
+    
